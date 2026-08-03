@@ -27,10 +27,7 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2 group">
-              <div className="w-10 h-10 bg-primary-500 rounded-xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
-                <span className="text-white text-xl font-bold">Q</span>
-              </div>
-              <span className="text-xl font-bold text-dark-900 hidden sm:block">
+              <span className="text-xl font-bold text-dark-900">
                 Quick<span className="text-primary-500">Bite</span>
               </span>
             </Link>
